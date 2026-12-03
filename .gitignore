@@ -2,6 +2,8 @@
 /vendor
 /storage
 npm-debug.log
+.env
+.env.local
 .editorconfig  
 .env.testing
 .DS_Store
@@ -11,11 +13,12 @@ npm-debug.log
 /.env.prod
 /database/seeds/.DS_Store
 /.phpunit.result.cache
+/.vscode
 /database/seeds/.DS_Store
 /.phpunit.result.cache
+/.vscode
 .psysh.php
 /bootstrap/cache/*
 .phpunit.result.cache
 /public/uploads
 
-config.bat
